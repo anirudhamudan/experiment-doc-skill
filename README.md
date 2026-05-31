@@ -1,8 +1,10 @@
 # experiment-doc — Claude Skill
 
-A Claude Code skill that guides product managers through writing a rigorous experiment doc, section by section.
+A Claude Code skill that guides anyone running a metric-driven experiment — product managers, founders, growth and ops people — through writing a rigorous experiment doc, section by section.
 
 Instead of staring at a blank template, you describe your problem or idea in plain language and Claude walks you through every section — asking the right questions, pushing back on weak hypotheses, and enforcing discipline (max 2 attacked sub-metrics, quickest possible MVP). At the end it produces a formatted document ready to share with your team.
+
+**Best fit:** experiments where success can be expressed as movement in a metric tree (a head metric that breaks into sub-metrics). That covers most product and growth work. If your experiment doesn't decompose that way — a standalone metric, a pricing test, a qualitative question — the skill adapts rather than forcing the framing.
 
 ## What it covers
 
